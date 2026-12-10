@@ -7,6 +7,7 @@ All notable changes to this project are documented in this file. The format foll
 
 ### Changed
 
+- **Contributors:** the crate is published to crates.io from a tag workflow (`release-crates.yml`) through Trusted Publishing, after approval in the `crates-io` environment.
 - **Pages:** the project site uses the current shared theme (0.23.2).
 - **Website:** the start page shows a recorded `knowledge-lint lint` run that fails on a broken
   glossary entry and passes after the fix, and how a run works as a diagram. What is checked per
