@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
       # The showcase uses captured output from examples/output/ (regenerate with
       # examples/capture.sh), so no cargo build is needed here.
