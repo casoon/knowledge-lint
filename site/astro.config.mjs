@@ -9,6 +9,7 @@ export default defineConfig({
   integrations: [
     casoonPages({
       name: 'knowledge-lint',
+      casoon: { path: '/tool-engineering/', label: 'Tool Engineering' },
       description:
         'Validates a Markdown + YAML-frontmatter knowledge base against a declarative _types.yml config.',
       tagline: 'Validate Markdown knowledge bases',

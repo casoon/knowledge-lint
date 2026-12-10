@@ -9,6 +9,7 @@ All notable changes to this project are documented in this file. The format foll
 
 - **Contributors:** the crate is published to crates.io from a tag workflow (`release-crates.yml`) through Trusted Publishing, after approval in the `crates-io` environment.
 - **Pages:** the project site uses the current shared theme (0.27.0).
+- **Pages:** the footer links the matching CASOON service page.
 - **Website:** the start page shows a recorded `knowledge-lint lint` run that fails on a broken
   glossary entry and passes after the fix, and how a run works as a diagram. What is checked per
   category kind is a diagram in the [docs overview](https://casoon.github.io/knowledge-lint/docs/).
